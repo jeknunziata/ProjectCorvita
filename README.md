@@ -1,7 +1,7 @@
 # Project CorVita
 
 <p align="center">
-  <img src="docs/img/corvita-logo.png" alt="Project CorVita" width="300">
+  <img src="src/Immagini/logoCorVita.jpeg" alt="Project CorVita" width="300">
 </p>
 
 <h3 align="center">A Smart Medical Records Management System</h3>
